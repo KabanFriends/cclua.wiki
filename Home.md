@@ -3,7 +3,7 @@ Welcome to the *cclua wiki*!
 This wiki will show basic tutorials on how to use cclua to code your OS maps, as well as the documentations of events and functions.
 
 ## Tutorials (WIP)
-- [Getting started]() 
+- [Getting Started]() 
 - [Examples]()
 
 ## Documentations (WIP)
