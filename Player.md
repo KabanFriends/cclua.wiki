@@ -1,6 +1,6 @@
 A `Player` is an object that holds a ClassiCube player.
 
-### `name` : string
+## `name` : string
 - Name of the player. Uses the "true name", which does not contain + at the end even if the server is set to use classicube-account-plus.
 
 ### `x` : number
