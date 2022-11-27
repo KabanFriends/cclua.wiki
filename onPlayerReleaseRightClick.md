@@ -1,6 +1,6 @@
 ### function: `onPlayerReleaseRightClick(event)`
 A function that is called when a player releases the right mouse button.<br>
-The `event` parameter contains following fields:
+The `event` object contains following fields:
 
 ### `player` : [[Player]]
 - The [[Player]] that triggered this event.
