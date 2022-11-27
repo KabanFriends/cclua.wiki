@@ -62,7 +62,7 @@ Available values for `location`:
   - `bottom3`
   - `chat`
 
-<img src="https://user-images.githubusercontent.com/45000995/204123068-1cba658c-2b3c-4166-831b-03fccb55b940.png" width="75%">
+<img src="https://user-images.githubusercontent.com/45000995/204123068-1cba658c-2b3c-4166-831b-03fccb55b940.png" width="85%">
 
 ### `kill(string: message)`
 - Kills the player and broadcasts a death message to everyone in the same level.
