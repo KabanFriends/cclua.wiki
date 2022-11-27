@@ -1,4 +1,4 @@
-A `Player` is an object that holds a ClassiCube player. It can be accessed from events or by using `level.getPlayers()` or `level.getPlayer(name)`.
+A `Player` is an object that holds a ClassiCube player. It can be accessed from events or by using [`level.getPlayers()`](https://github.com/KabanFriends/cclua/wiki/Level) or [`level.getPlayer(name)`](https://github.com/KabanFriends/cclua/wiki/Level#getplayerstring-name--player).
 
 ### `name` : string
 - Name of the player. Uses the "true name", which does not contain + at the end even if the server is set to use classicube-account-plus.
