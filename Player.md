@@ -62,7 +62,7 @@ Available values for `location`:
   - `bottom3`
   - `chat`
 
-TODO: add image for cpe message locations
+<img src="https://user-images.githubusercontent.com/45000995/204123068-1cba658c-2b3c-4166-831b-03fccb55b940.png" width="75%">
 
 ### `kill(string: message)`
 - Kills the player and broadcasts a death message to everyone in the same level.
