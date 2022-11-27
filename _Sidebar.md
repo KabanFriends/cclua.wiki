@@ -1,6 +1,7 @@
 * [[Home]]
 * Tutorials
   * [[Getting Started]]
+  * [[Calling Functions]]
 * Documentations
   * Game
     * [[Player]]
