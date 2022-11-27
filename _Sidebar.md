@@ -1,7 +1,6 @@
 * [[Home]]
 * Tutorials
   * [[Getting Started]]
-  * [[Examples]]
 * Documentations
   * Game
     * [[Player]]
