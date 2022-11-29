@@ -1,4 +1,4 @@
-`Particle`s are objects used to register custom particles. You can get a new particle object by calling [`particle.new()`](https://github.com/KabanFriends/cclua/wiki/Particle#particlenew)`.
+`Particle`s are objects used to register custom particles. You can get a new particle object by calling [`particle.new()`](https://github.com/KabanFriends/cclua/wiki/Particle#particlenew).
 Upon creating a new particle object, you can edit the following properties before registering the particle.
 
 ### `x` : number
