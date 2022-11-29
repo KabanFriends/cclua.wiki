@@ -158,5 +158,5 @@ player.addHotkey("hello chat", "F", "ctrl", "shift") -- Runs "/input hello chat"
 - `yaw` and `pitch` values are optional. If these values are not specified, it will not keep the player's rotation.
 
 ### `playParticle(string: name, number: x, number: y, number: z, [number: originX, number: originY, number: originZ])`
-- Plays a particle effect by given name. Particle effects must be reigstered before playing one. See [[Particles]] page for more information.
+- Plays a particle effect by given name. Particle effects must be reigstered before playing one. See [[Particle]] page for more information.
 - `originX`, `originY`, `originZ` are optional parametrs to determine from which the particles move away.
