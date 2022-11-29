@@ -79,7 +79,7 @@ Particles can be registered and unregistered using following functions. `particl
 - Returns a new instance of particle table. See above for the properties you can edit.
 
 ### `particle.register(string: name, table: particle)`
-- Registers a particle table that was created using `particle.new()`. You can register up to 256 particles.
+- Registers a particle table that was created using `particle.new()`, with the given name. You can register up to 256 particles.
 - Note that this will send the particle data to all players in the level, which might cause lags when used on loop.
 
 ### `particle.unregister(string: name)`
