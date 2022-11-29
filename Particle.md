@@ -84,3 +84,40 @@ Particles can be registered and unregistered using following functions. `particl
 
 ### `particle.unregister(string: name)`
 - Unregisters a particle by its name, and frees up the internal space taken by that particle.
+
+# Example
+```lua
+local par = particle.new()
+	
+par.x = 0
+par.y = 0
+par.width = 10
+par.height = 10
+
+par.tintRed = 255
+par.tintGreen = 163
+par.tintBlue = 190
+
+par.frameCount = 8
+par.particleCount = 1
+
+par.size = 8
+par.sizeVariation = 0.5
+
+par.spread = 0.5
+par.speed = 0.25
+par.gravity = -1
+
+par.lifetime = 0.5
+par.lifetimeVariation = 0
+
+par.expireUponTouchingGround = false
+par.collideSolid = false
+par.collideLiquid = false
+par.collideLeaves = false
+
+par.fullBright = true
+
+particle.register("heart", par)
+player.playParticle("heart", player.x, player.y, player.z, player.x)
+```
