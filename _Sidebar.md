@@ -2,6 +2,7 @@
 * Tutorials
   * [[Getting Started]]
   * [[Calling Functions]]
+  * [[Data Storage]]
 * Documentations
   * Game
     * [[Player]]
