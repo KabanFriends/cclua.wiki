@@ -14,7 +14,7 @@ end
 function onPlayerPressLeftClick(e)
     local p = e.player
     p.clicks = p.clicks + 1
-    p.message("You left clicked " .. tostring(p.clicks) .. "tiems!")
+    p.message("You left clicked " .. tostring(p.clicks) .. " tiems!")
     -- Write how many times the player has clicked
     level.writeData(p.name .. ".clicks", p.clicks)
 end
