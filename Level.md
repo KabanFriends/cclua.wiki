@@ -27,3 +27,25 @@ A `Level` is an object that holds the level that the script is running on. It ca
 
 ### `getBlockAt(number: x, number: y, number: z)` : number
 - Gets the numerical ID of a block at the specified coordinate in the level.
+
+## Data Storage
+This section is the documentation of data storage related functions. See [[Data Storage]] for more information about data storages.
+
+### `writeData(string: key, string/number/boolean: data)`
+- Writes a data with the specified key to the level's data storage.
+
+### `readData(string: key)` : string/number/boolean
+- Reads a data with the specified key from the level's data storage.
+- Returns `nil` if the specified key doesn't exist.
+
+### `removeData(string: key)`
+- Removes a data with the specified key from the level's data storage.
+
+### `dataExists(string: key)` : boolean
+- Returns true if a data with the specified key exists in the level's data storage.
+
+### `getAllData()` : table
+- Returns a table with all keys and their data in the level's data storage.
+
+### `clearAllData()`
+- Clears all data from the level's data storage.
