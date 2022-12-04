@@ -9,6 +9,9 @@ A `Level` is an object that holds the level that the script is running on. It ca
 ### `epochMs` : number
 - The number of milliseconds that have passed since the unix epoch time (January 1, 1970).
 
+### `broadcast(string: message)`
+- Sends a message to all players in the level.
+
 ### `getPlayers()` : table
 - Returns the list of [[Player]]s currently in the level.
 
