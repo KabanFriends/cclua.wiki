@@ -119,5 +119,5 @@ par.collideLeaves = false
 par.fullBright = true
 
 particle.register("heart", par)
-player.playParticle("heart", player.x, player.y, player.z, player.x) -- Plays the registered particle effect
+player.playParticle("heart", player.x, player.y, player.z) -- Plays the registered particle effect
 ```
