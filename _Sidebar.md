@@ -4,7 +4,7 @@
   * [[Calling Functions]]
   * [[Data Storage]]
 * Documentations
-  * Game
+  * Objects
     * [[Player]]
     * [[Level]]
     * [[Particle]]
