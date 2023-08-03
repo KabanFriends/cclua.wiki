@@ -22,7 +22,7 @@ A `Level` is an object that holds the level that the script is running on. It ca
 - Gets the name of a block by its numerical ID. (e.g. 1 -> "Stone", 2 -> "Grass Block")
 
 ### `getBlockId(string: name)` : number
-- Gets the numerical ID of a block by its ID.
+- Gets the numerical ID of a block by its name.
 
 ### `placeBlock(number/string: block, number: x, number: y, number: z)`
 - Places a block at the specified coordinate in the level.
