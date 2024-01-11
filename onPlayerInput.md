@@ -9,4 +9,4 @@ The `event` object contains following fields:
 - The inputted text of this event.
 
 ### `args` : table
-- The inputted text, splitted at ` `(space) characters. Returns the list of splitted parts.
+- The inputted text, split at ` `(space) characters. Returns the list of splitted parts.
