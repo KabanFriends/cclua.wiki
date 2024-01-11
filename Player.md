@@ -124,7 +124,7 @@ player.setEnv("maxFog", 69)
 - Adds a hotkey for the player. Pressing the key will make the player run the /input command with the specified input string. (Thus triggering the [[onPlayerInput]] event)
 - Hotkeys defined by the level script will automatically be removed when the player leaves the level.
 - See https://minecraft.fandom.com/el/wiki/Key_codes#Full_table for a list of key names.
-- Available modifie` key names:
+- Available modifier key names:
   - `shift`
   - `ctrl`
   - `alt`
