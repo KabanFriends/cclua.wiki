@@ -9,4 +9,6 @@ The `event` object contains following fields:
 - The inputted text of this event.
 
 ### `args` : table
-- The inputted text, split at ` `(space) characters. Returns the list of splitted parts.
+- The inputted text, split at ` `(space) characters. Returns the list of split parts. For example:
+  - Player input: `/input hello world`
+  - args: `["hello", "world"]`
